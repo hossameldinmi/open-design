@@ -1,0 +1,19 @@
+{
+  "candidateId": "a3c7b402-ad1a-464d-834b-d9d07e05bd38",
+  "projectId": "ds-lets-create-a-design-design-system",
+  "runId": "3f9ec507-f4bb-4391-aef0-4b604e9ed4ac",
+  "conversationId": "c1f2573a-28ae-463b-bf1a-e7360a8d0ac2",
+  "provenance": {
+    "summary": "Detected from context/source-context.md after a successful run.",
+    "detectedAt": 1781031874255
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 14582,
+      "copied": true
+    }
+  ]
+}
